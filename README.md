@@ -8,23 +8,23 @@
 <img src="assets/generated/head-repositories.svg" alt="Repositories" width="100%">
 
 <p align="center">
-<a href="https://github.com/mehroofsaba/wobble"><img src="assets/generated/project-01.svg" alt="wobble" width="392"></a>
-<a href="https://github.com/mehroofsaba/lumen"><img src="assets/generated/project-02.svg" alt="lumen" width="392"></a>
-<a href="https://github.com/mehroofsaba/Wobble_demo"><img src="assets/generated/project-03.svg" alt="Wobble_demo" width="392"></a>
-<a href="https://github.com/mehroofsaba/Portfolio"><img src="assets/generated/project-04.svg" alt="Portfolio" width="392"></a>
-<a href="https://github.com/mehroofsaba/Aquaria"><img src="assets/generated/project-05.svg" alt="Aquaria" width="392"></a>
-<a href="https://github.com/mehroofsaba/mori"><img src="assets/generated/project-06.svg" alt="mori" width="392"></a>
+<a href="https://github.com/mehroofsaba/Oneiric"><img src="assets/generated/project-01.svg" alt="Oneiric" width="392"></a>
+<a href="https://github.com/mehroofsaba/wobble"><img src="assets/generated/project-02.svg" alt="wobble" width="392"></a>
+<a href="https://github.com/mehroofsaba/lumen"><img src="assets/generated/project-03.svg" alt="lumen" width="392"></a>
+<a href="https://github.com/mehroofsaba/Wobble_demo"><img src="assets/generated/project-04.svg" alt="Wobble_demo" width="392"></a>
+<a href="https://github.com/mehroofsaba/Portfolio"><img src="assets/generated/project-05.svg" alt="Portfolio" width="392"></a>
+<a href="https://github.com/mehroofsaba/Aquaria"><img src="assets/generated/project-06.svg" alt="Aquaria" width="392"></a>
 </p>
 
 <img src="assets/generated/head-activity.svg" alt="Recent Activity" width="100%">
 
 <p align="center">
-<a href="https://github.com/mehroofsaba/wobble/commit/1d9f2323450db3f620d1561e2187f196c4b86c38"><img src="assets/generated/commit-01.svg" alt="wobble: Fix punctuation in project description" width="392"></a>
-<a href="https://github.com/mehroofsaba/lumen/commit/64c33718d409ac787c8fce241b5b0a1062750ddf"><img src="assets/generated/commit-02.svg" alt="lumen: Fix formatting in README.md" width="392"></a>
-<a href="https://github.com/mehroofsaba/Wobble_demo/commit/b57862ab78d0b81f34c8b73c6836627a85c948ee"><img src="assets/generated/commit-03.svg" alt="Wobble_demo: Refresh Wobble README for new users" width="392"></a>
-<a href="https://github.com/mehroofsaba/Portfolio/commit/f6faf111eccc8b5ceb0bef7fafa45832edc65d8b"><img src="assets/generated/commit-04.svg" alt="Portfolio: Merge branch 'main' of https://github.com/mehroofsaba/Portfolio" width="392"></a>
-<a href="https://github.com/mehroofsaba/Aquaria/commit/525064c1de31857b6568007079eb598acbee9276"><img src="assets/generated/commit-05.svg" alt="Aquaria: Update Journal component, worlds data, and global styles" width="392"></a>
-<a href="https://github.com/mehroofsaba/mori/commit/546be2efdda0ccebe71726ac5a94df3e8cb13e9b"><img src="assets/generated/commit-06.svg" alt="mori: Fix formatting in README.md links section" width="392"></a>
+<a href="https://github.com/mehroofsaba/Oneiric/commit/ea425c1b43ffcb2f4e64aac61aa7ab8122830fe6"><img src="assets/generated/commit-01.svg" alt="Oneiric: Merge pull request #4 from mehroofsaba/mood-history-empty-state-1" width="392"></a>
+<a href="https://github.com/mehroofsaba/wobble/commit/1d9f2323450db3f620d1561e2187f196c4b86c38"><img src="assets/generated/commit-02.svg" alt="wobble: Fix punctuation in project description" width="392"></a>
+<a href="https://github.com/mehroofsaba/lumen/commit/64c33718d409ac787c8fce241b5b0a1062750ddf"><img src="assets/generated/commit-03.svg" alt="lumen: Fix formatting in README.md" width="392"></a>
+<a href="https://github.com/mehroofsaba/Wobble_demo/commit/b57862ab78d0b81f34c8b73c6836627a85c948ee"><img src="assets/generated/commit-04.svg" alt="Wobble_demo: Refresh Wobble README for new users" width="392"></a>
+<a href="https://github.com/mehroofsaba/Portfolio/commit/f6faf111eccc8b5ceb0bef7fafa45832edc65d8b"><img src="assets/generated/commit-05.svg" alt="Portfolio: Merge branch 'main' of https://github.com/mehroofsaba/Portfolio" width="392"></a>
+<a href="https://github.com/mehroofsaba/Aquaria/commit/525064c1de31857b6568007079eb598acbee9276"><img src="assets/generated/commit-06.svg" alt="Aquaria: Update Journal component, worlds data, and global styles" width="392"></a>
 </p>
 
 <img src="assets/generated/head-contributions.svg" alt="Contribution Activity" width="100%">
