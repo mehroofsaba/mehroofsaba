@@ -19,7 +19,7 @@
 <img src="assets/generated/head-activity.svg" alt="Recent Activity" width="100%">
 
 <p align="center">
-<a href="https://github.com/mehroofsaba/Oneiric/commit/50aabd1478d2c8c1fe536dd24a95e315a2af78f9"><img src="assets/generated/commit-01.svg" alt="Oneiric: Redesign Mood History empty state as a full-page dreamscape (#8)" width="392"></a>
+<a href="https://github.com/mehroofsaba/Oneiric/commit/a4f4ee3451b545ce4d32e48384cbb631cf9f3696"><img src="assets/generated/commit-01.svg" alt="Oneiric: Fix formatting of database configuration variables" width="392"></a>
 <a href="https://github.com/mehroofsaba/wobble/commit/1d9f2323450db3f620d1561e2187f196c4b86c38"><img src="assets/generated/commit-02.svg" alt="wobble: Fix punctuation in project description" width="392"></a>
 <a href="https://github.com/mehroofsaba/lumen/commit/64c33718d409ac787c8fce241b5b0a1062750ddf"><img src="assets/generated/commit-03.svg" alt="lumen: Fix formatting in README.md" width="392"></a>
 <a href="https://github.com/mehroofsaba/Wobble_demo/commit/b57862ab78d0b81f34c8b73c6836627a85c948ee"><img src="assets/generated/commit-04.svg" alt="Wobble_demo: Refresh Wobble README for new users" width="392"></a>
