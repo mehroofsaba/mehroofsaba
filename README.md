@@ -19,7 +19,7 @@
 <img src="assets/generated/head-activity.svg" alt="Recent Activity" width="100%">
 
 <p align="center">
-<a href="https://github.com/mehroofsaba/Calculator/commit/be7c355731625ca45a9c09df1b60aa093aaedeec"><img src="assets/generated/commit-01.svg" alt="Calculator: Remove extra newline before Light Mode section" width="392"></a>
+<a href="https://github.com/mehroofsaba/Calculator/commit/ccdc38a6c1b372edf93cba8f8ccb3482876bfca5"><img src="assets/generated/commit-01.svg" alt="Calculator: Remove extra newline in README.md" width="392"></a>
 <a href="https://github.com/mehroofsaba/Oneiric/commit/5db5be49851e4bbcddc8ae4fe15172390c663ce7"><img src="assets/generated/commit-02.svg" alt="Oneiric: Merge pull request #10 from mehroofsaba/new-theme" width="392"></a>
 <a href="https://github.com/mehroofsaba/TaskPetal/commit/b29878bf752bb52e21cdf1a57b7e43041efbe774"><img src="assets/generated/commit-03.svg" alt="TaskPetal: Fix formatting of features section in README" width="392"></a>
 <a href="https://github.com/mehroofsaba/HissyHiss/commit/92f3fe5e76cc36abb002cb1a05f5a129a5d265ad"><img src="assets/generated/commit-04.svg" alt="HissyHiss: Fix formatting and clarify control instructions" width="392"></a>
