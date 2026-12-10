@@ -8,23 +8,23 @@
 <img src="assets/generated/head-repositories.svg" alt="Repositories" width="100%">
 
 <p align="center">
-<a href="https://github.com/mehroofsaba/Oneiric"><img src="assets/generated/project-01.svg" alt="Oneiric" width="392"></a>
-<a href="https://github.com/mehroofsaba/TaskPetal"><img src="assets/generated/project-02.svg" alt="TaskPetal" width="392"></a>
-<a href="https://github.com/mehroofsaba/HissyHiss"><img src="assets/generated/project-03.svg" alt="HissyHiss" width="392"></a>
-<a href="https://github.com/mehroofsaba/Aquaria"><img src="assets/generated/project-04.svg" alt="Aquaria" width="392"></a>
-<a href="https://github.com/mehroofsaba/the-great-crossing"><img src="assets/generated/project-05.svg" alt="the-great-crossing" width="392"></a>
-<a href="https://github.com/mehroofsaba/Wobble_demo"><img src="assets/generated/project-06.svg" alt="Wobble_demo" width="392"></a>
+<a href="https://github.com/mehroofsaba/Calculator"><img src="assets/generated/project-01.svg" alt="Calculator — A hello kitty themed calculator that can do scientific calculations, calculate tips, change units and the basic calculation. " width="392"></a>
+<a href="https://github.com/mehroofsaba/Oneiric"><img src="assets/generated/project-02.svg" alt="Oneiric" width="392"></a>
+<a href="https://github.com/mehroofsaba/TaskPetal"><img src="assets/generated/project-03.svg" alt="TaskPetal" width="392"></a>
+<a href="https://github.com/mehroofsaba/HissyHiss"><img src="assets/generated/project-04.svg" alt="HissyHiss" width="392"></a>
+<a href="https://github.com/mehroofsaba/Aquaria"><img src="assets/generated/project-05.svg" alt="Aquaria" width="392"></a>
+<a href="https://github.com/mehroofsaba/the-great-crossing"><img src="assets/generated/project-06.svg" alt="the-great-crossing" width="392"></a>
 </p>
 
 <img src="assets/generated/head-activity.svg" alt="Recent Activity" width="100%">
 
 <p align="center">
-<a href="https://github.com/mehroofsaba/Oneiric/commit/5db5be49851e4bbcddc8ae4fe15172390c663ce7"><img src="assets/generated/commit-01.svg" alt="Oneiric: Merge pull request #10 from mehroofsaba/new-theme" width="392"></a>
-<a href="https://github.com/mehroofsaba/TaskPetal/commit/b29878bf752bb52e21cdf1a57b7e43041efbe774"><img src="assets/generated/commit-02.svg" alt="TaskPetal: Fix formatting of features section in README" width="392"></a>
-<a href="https://github.com/mehroofsaba/HissyHiss/commit/92f3fe5e76cc36abb002cb1a05f5a129a5d265ad"><img src="assets/generated/commit-03.svg" alt="HissyHiss: Fix formatting and clarify control instructions" width="392"></a>
-<a href="https://github.com/mehroofsaba/Aquaria/commit/92adda16db68994cdbaa782ffdf6afe978484e94"><img src="assets/generated/commit-04.svg" alt="Aquaria: Fix formatting in README.md" width="392"></a>
-<a href="https://github.com/mehroofsaba/the-great-crossing/commit/3807df1e9459c8b27bd9a0eba6641b5176d6185b"><img src="assets/generated/commit-05.svg" alt="the-great-crossing: Fix formatting of features list in README.md" width="392"></a>
-<a href="https://github.com/mehroofsaba/Wobble_demo/commit/0d402da70901cf85d3502cc69cd55946390dd0e3"><img src="assets/generated/commit-06.svg" alt="Wobble_demo: Fix bullet point formatting in README" width="392"></a>
+<a href="https://github.com/mehroofsaba/Calculator/commit/be7c355731625ca45a9c09df1b60aa093aaedeec"><img src="assets/generated/commit-01.svg" alt="Calculator: Remove extra newline before Light Mode section" width="392"></a>
+<a href="https://github.com/mehroofsaba/Oneiric/commit/5db5be49851e4bbcddc8ae4fe15172390c663ce7"><img src="assets/generated/commit-02.svg" alt="Oneiric: Merge pull request #10 from mehroofsaba/new-theme" width="392"></a>
+<a href="https://github.com/mehroofsaba/TaskPetal/commit/b29878bf752bb52e21cdf1a57b7e43041efbe774"><img src="assets/generated/commit-03.svg" alt="TaskPetal: Fix formatting of features section in README" width="392"></a>
+<a href="https://github.com/mehroofsaba/HissyHiss/commit/92f3fe5e76cc36abb002cb1a05f5a129a5d265ad"><img src="assets/generated/commit-04.svg" alt="HissyHiss: Fix formatting and clarify control instructions" width="392"></a>
+<a href="https://github.com/mehroofsaba/Aquaria/commit/92adda16db68994cdbaa782ffdf6afe978484e94"><img src="assets/generated/commit-05.svg" alt="Aquaria: Fix formatting in README.md" width="392"></a>
+<a href="https://github.com/mehroofsaba/the-great-crossing/commit/3807df1e9459c8b27bd9a0eba6641b5176d6185b"><img src="assets/generated/commit-06.svg" alt="the-great-crossing: Fix formatting of features list in README.md" width="392"></a>
 </p>
 
 <img src="assets/generated/head-contributions.svg" alt="Contribution Activity" width="100%">
