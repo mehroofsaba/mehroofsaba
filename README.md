@@ -19,7 +19,7 @@
 <img src="assets/generated/head-activity.svg" alt="Recent Activity" width="100%">
 
 <p align="center">
-<a href="https://github.com/mehroofsaba/sip-crunch/commit/dbd1e493f9ededdd180275230af9a2f2468e21f7"><img src="assets/generated/commit-01.svg" alt="sip-crunch: Fix cookie and lemonade photo filenames" width="392"></a>
+<a href="https://github.com/mehroofsaba/sip-crunch/commit/87fe19c9513d39646050221fd2d898908dd8dcb6"><img src="assets/generated/commit-01.svg" alt="sip-crunch: Fix formatting in README.md" width="392"></a>
 <a href="https://github.com/mehroofsaba/CyberDefuse/commit/e3ea4ba7a09320969ccdd72cbaeabb810fddfba6"><img src="assets/generated/commit-02.svg" alt="CyberDefuse: Add game description to README" width="392"></a>
 <a href="https://github.com/mehroofsaba/mori/commit/c1b30a6c6d4a30eca7b3a1f9622ba75b54421b3a"><img src="assets/generated/commit-03.svg" alt="mori: Fix formatting of section titles in README.md" width="392"></a>
 <a href="https://github.com/mehroofsaba/Calculator/commit/ccdc38a6c1b372edf93cba8f8ccb3482876bfca5"><img src="assets/generated/commit-04.svg" alt="Calculator: Remove extra newline in README.md" width="392"></a>
