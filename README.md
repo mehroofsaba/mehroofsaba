@@ -19,7 +19,7 @@
 <img src="assets/generated/head-activity.svg" alt="Recent Activity" width="100%">
 
 <p align="center">
-<a href="https://github.com/mehroofsaba/sip-crunch/commit/f0e9eab7ba871a2fe06acc39f1963dce27ab04a4"><img src="assets/generated/commit-01.svg" alt="sip-crunch: Fix formatting issue in README notes section" width="392"></a>
+<a href="https://github.com/mehroofsaba/sip-crunch/commit/7417278725d267714bc35b1cfe458ae2f9a90514"><img src="assets/generated/commit-01.svg" alt="sip-crunch: Fix formatting in README title" width="392"></a>
 <a href="https://github.com/mehroofsaba/CyberDefuse/commit/e3ea4ba7a09320969ccdd72cbaeabb810fddfba6"><img src="assets/generated/commit-02.svg" alt="CyberDefuse: Add game description to README" width="392"></a>
 <a href="https://github.com/mehroofsaba/mori/commit/c1b30a6c6d4a30eca7b3a1f9622ba75b54421b3a"><img src="assets/generated/commit-03.svg" alt="mori: Fix formatting of section titles in README.md" width="392"></a>
 <a href="https://github.com/mehroofsaba/Calculator/commit/ccdc38a6c1b372edf93cba8f8ccb3482876bfca5"><img src="assets/generated/commit-04.svg" alt="Calculator: Remove extra newline in README.md" width="392"></a>
