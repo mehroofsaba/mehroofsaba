@@ -8,12 +8,12 @@
 <img src="assets/generated/head-repositories.svg" alt="Repositories" width="100%">
 
 <p align="center">
-<a href="https://github.com/mehroofsaba/TaskPetal"><img src="assets/generated/project-01.svg" alt="TaskPetal" width="392"></a>
-<a href="https://github.com/mehroofsaba/sip-crunch"><img src="assets/generated/project-02.svg" alt="sip-crunch" width="392"></a>
-<a href="https://github.com/mehroofsaba/CyberDefuse"><img src="assets/generated/project-03.svg" alt="CyberDefuse" width="392"></a>
-<a href="https://github.com/mehroofsaba/mori"><img src="assets/generated/project-04.svg" alt="mori" width="392"></a>
-<a href="https://github.com/mehroofsaba/Calculator"><img src="assets/generated/project-05.svg" alt="Calculator — A hello kitty themed calculator that can do scientific calculations, calculate tips, change units and the basic calculation. " width="392"></a>
-<a href="https://github.com/mehroofsaba/Oneiric"><img src="assets/generated/project-06.svg" alt="Oneiric" width="392"></a>
+<a href="https://github.com/mehroofsaba/pixie"><img src="assets/generated/project-01.svg" alt="pixie" width="392"></a>
+<a href="https://github.com/mehroofsaba/TaskPetal"><img src="assets/generated/project-02.svg" alt="TaskPetal" width="392"></a>
+<a href="https://github.com/mehroofsaba/sip-crunch"><img src="assets/generated/project-03.svg" alt="sip-crunch" width="392"></a>
+<a href="https://github.com/mehroofsaba/CyberDefuse"><img src="assets/generated/project-04.svg" alt="CyberDefuse" width="392"></a>
+<a href="https://github.com/mehroofsaba/mori"><img src="assets/generated/project-05.svg" alt="mori" width="392"></a>
+<a href="https://github.com/mehroofsaba/Calculator"><img src="assets/generated/project-06.svg" alt="Calculator — A hello kitty themed calculator that can do scientific calculations, calculate tips, change units and the basic calculation. " width="392"></a>
 </p>
 
 <img src="assets/generated/head-activity.svg" alt="Recent Activity" width="100%">
