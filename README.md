@@ -8,9 +8,9 @@
 <img src="assets/generated/head-repositories.svg" alt="Repositories" width="100%">
 
 <p align="center">
-<a href="https://github.com/mehroofsaba/TaskPetal"><img src="assets/generated/project-01.svg" alt="TaskPetal" width="392"></a>
+<a href="https://github.com/mehroofsaba/sip-crunch"><img src="assets/generated/project-01.svg" alt="sip-crunch" width="392"></a>
 <a href="https://github.com/mehroofsaba/pixie"><img src="assets/generated/project-02.svg" alt="pixie" width="392"></a>
-<a href="https://github.com/mehroofsaba/sip-crunch"><img src="assets/generated/project-03.svg" alt="sip-crunch" width="392"></a>
+<a href="https://github.com/mehroofsaba/TaskPetal"><img src="assets/generated/project-03.svg" alt="TaskPetal" width="392"></a>
 <a href="https://github.com/mehroofsaba/CyberDefuse"><img src="assets/generated/project-04.svg" alt="CyberDefuse" width="392"></a>
 <a href="https://github.com/mehroofsaba/mori"><img src="assets/generated/project-05.svg" alt="mori" width="392"></a>
 <a href="https://github.com/mehroofsaba/Calculator"><img src="assets/generated/project-06.svg" alt="Calculator — A hello kitty themed calculator that can do scientific calculations, calculate tips, change units and the basic calculation. " width="392"></a>
@@ -19,12 +19,12 @@
 <img src="assets/generated/head-activity.svg" alt="Recent Activity" width="100%">
 
 <p align="center">
-<a href="https://github.com/mehroofsaba/TaskPetal/commit/38d97cc8686f504fb259f6b37faee652bfcd6460"><img src="assets/generated/commit-01.svg" alt="TaskPetal: Update README.md" width="392"></a>
-<a href="https://github.com/mehroofsaba/sip-crunch/commit/6e38843dade01486b762a26a44c28ef01178f4d8"><img src="assets/generated/commit-02.svg" alt="sip-crunch: Fix formatting in README description" width="392"></a>
-<a href="https://github.com/mehroofsaba/CyberDefuse/commit/e3ea4ba7a09320969ccdd72cbaeabb810fddfba6"><img src="assets/generated/commit-03.svg" alt="CyberDefuse: Add game description to README" width="392"></a>
-<a href="https://github.com/mehroofsaba/mori/commit/c1b30a6c6d4a30eca7b3a1f9622ba75b54421b3a"><img src="assets/generated/commit-04.svg" alt="mori: Fix formatting of section titles in README.md" width="392"></a>
-<a href="https://github.com/mehroofsaba/Calculator/commit/ccdc38a6c1b372edf93cba8f8ccb3482876bfca5"><img src="assets/generated/commit-05.svg" alt="Calculator: Remove extra newline in README.md" width="392"></a>
-<a href="https://github.com/mehroofsaba/Oneiric/commit/5db5be49851e4bbcddc8ae4fe15172390c663ce7"><img src="assets/generated/commit-06.svg" alt="Oneiric: Merge pull request #10 from mehroofsaba/new-theme" width="392"></a>
+<a href="https://github.com/mehroofsaba/sip-crunch/commit/ddd6fe1a20120ae19e4e1cda25e33858b2d6dfa6"><img src="assets/generated/commit-01.svg" alt="sip-crunch: Merge pull request #8 from mehroofsaba/feat/hero-branding-logo" width="392"></a>
+<a href="https://github.com/mehroofsaba/pixie/commit/ee6215fbf79e4713459e3ca212c2e96ba93b2b21"><img src="assets/generated/commit-02.svg" alt="pixie: Initial commit: PIXIE image-to-pixel-art studio" width="392"></a>
+<a href="https://github.com/mehroofsaba/TaskPetal/commit/38d97cc8686f504fb259f6b37faee652bfcd6460"><img src="assets/generated/commit-03.svg" alt="TaskPetal: Update README.md" width="392"></a>
+<a href="https://github.com/mehroofsaba/CyberDefuse/commit/e3ea4ba7a09320969ccdd72cbaeabb810fddfba6"><img src="assets/generated/commit-04.svg" alt="CyberDefuse: Add game description to README" width="392"></a>
+<a href="https://github.com/mehroofsaba/mori/commit/c1b30a6c6d4a30eca7b3a1f9622ba75b54421b3a"><img src="assets/generated/commit-05.svg" alt="mori: Fix formatting of section titles in README.md" width="392"></a>
+<a href="https://github.com/mehroofsaba/Calculator/commit/ccdc38a6c1b372edf93cba8f8ccb3482876bfca5"><img src="assets/generated/commit-06.svg" alt="Calculator: Remove extra newline in README.md" width="392"></a>
 </p>
 
 <img src="assets/generated/head-contributions.svg" alt="Contribution Activity" width="100%">
