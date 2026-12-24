@@ -19,7 +19,7 @@
 <img src="assets/generated/head-activity.svg" alt="Recent Activity" width="100%">
 
 <p align="center">
-<a href="https://github.com/mehroofsaba/pixie/commit/1c0d1c9ce844c3d29fb7dbc18480fa339f4af083"><img src="assets/generated/commit-01.svg" alt="pixie: Fix formatting in README.md" width="392"></a>
+<a href="https://github.com/mehroofsaba/pixie/commit/f407f37ca00710243e0d31c9586071d246b33c4b"><img src="assets/generated/commit-01.svg" alt="pixie: Remove GitHub push instructions from README" width="392"></a>
 <a href="https://github.com/mehroofsaba/sip-crunch/commit/ddd6fe1a20120ae19e4e1cda25e33858b2d6dfa6"><img src="assets/generated/commit-02.svg" alt="sip-crunch: Merge pull request #8 from mehroofsaba/feat/hero-branding-logo" width="392"></a>
 <a href="https://github.com/mehroofsaba/TaskPetal/commit/38d97cc8686f504fb259f6b37faee652bfcd6460"><img src="assets/generated/commit-03.svg" alt="TaskPetal: Update README.md" width="392"></a>
 <a href="https://github.com/mehroofsaba/CyberDefuse/commit/e3ea4ba7a09320969ccdd72cbaeabb810fddfba6"><img src="assets/generated/commit-04.svg" alt="CyberDefuse: Add game description to README" width="392"></a>
