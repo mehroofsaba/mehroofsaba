@@ -9,17 +9,17 @@
 
 <p align="center">
 <a href="https://github.com/mehroofsaba/typecraft"><img src="assets/generated/project-01.svg" alt="typecraft" width="392"></a>
-<a href="https://github.com/mehroofsaba/pixie"><img src="assets/generated/project-02.svg" alt="pixie" width="392"></a>
-<a href="https://github.com/mehroofsaba/sip-crunch"><img src="assets/generated/project-03.svg" alt="sip-crunch" width="392"></a>
-<a href="https://github.com/mehroofsaba/TaskPetal"><img src="assets/generated/project-04.svg" alt="TaskPetal" width="392"></a>
-<a href="https://github.com/mehroofsaba/CyberDefuse"><img src="assets/generated/project-05.svg" alt="CyberDefuse" width="392"></a>
-<a href="https://github.com/mehroofsaba/mori"><img src="assets/generated/project-06.svg" alt="mori" width="392"></a>
+<a href="https://github.com/mehroofsaba/GitLore"><img src="assets/generated/project-02.svg" alt="GitLore" width="392"></a>
+<a href="https://github.com/mehroofsaba/kreate"><img src="assets/generated/project-03.svg" alt="kreate" width="392"></a>
+<a href="https://github.com/mehroofsaba/pixie"><img src="assets/generated/project-04.svg" alt="pixie" width="392"></a>
+<a href="https://github.com/mehroofsaba/sip-crunch"><img src="assets/generated/project-05.svg" alt="sip-crunch" width="392"></a>
+<a href="https://github.com/mehroofsaba/TaskPetal"><img src="assets/generated/project-06.svg" alt="TaskPetal" width="392"></a>
 </p>
 
 <img src="assets/generated/head-activity.svg" alt="Recent Activity" width="100%">
 
 <p align="center">
-<a href="https://github.com/mehroofsaba/typecraft/commit/e5e9660e090367ba1b1bc7b5de494b5cc679763a"><img src="assets/generated/commit-01.svg" alt="typecraft: Initial commit: build TYPECRAFT typography studio" width="392"></a>
+<a href="https://github.com/mehroofsaba/typecraft/commit/926fc741a58cd8553a04884a8f68f6c7a5bc06bf"><img src="assets/generated/commit-01.svg" alt="typecraft: Merge pull request #1 from mehroofsaba/docs/polished-readme" width="392"></a>
 <a href="https://github.com/mehroofsaba/pixie/commit/f407f37ca00710243e0d31c9586071d246b33c4b"><img src="assets/generated/commit-02.svg" alt="pixie: Remove GitHub push instructions from README" width="392"></a>
 <a href="https://github.com/mehroofsaba/sip-crunch/commit/ddd6fe1a20120ae19e4e1cda25e33858b2d6dfa6"><img src="assets/generated/commit-03.svg" alt="sip-crunch: Merge pull request #8 from mehroofsaba/feat/hero-branding-logo" width="392"></a>
 <a href="https://github.com/mehroofsaba/TaskPetal/commit/38d97cc8686f504fb259f6b37faee652bfcd6460"><img src="assets/generated/commit-04.svg" alt="TaskPetal: Update README.md" width="392"></a>
