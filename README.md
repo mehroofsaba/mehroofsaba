@@ -19,7 +19,7 @@
 <img src="assets/generated/head-activity.svg" alt="Recent Activity" width="100%">
 
 <p align="center">
-<a href="https://github.com/mehroofsaba/GitLore/commit/ee81898eb99595cc6813b7df647dcd4b306a6667"><img src="assets/generated/commit-01.svg" alt="GitLore: Describe your changes" width="392"></a>
+<a href="https://github.com/mehroofsaba/GitLore/commit/a8df6977da83205acf1c87f5b2df935900f96fe1"><img src="assets/generated/commit-01.svg" alt="GitLore: Clarify GitHub sign-in and permissions" width="392"></a>
 <a href="https://github.com/mehroofsaba/typecraft/commit/926fc741a58cd8553a04884a8f68f6c7a5bc06bf"><img src="assets/generated/commit-02.svg" alt="typecraft: Merge pull request #1 from mehroofsaba/docs/polished-readme" width="392"></a>
 <a href="https://github.com/mehroofsaba/pixie/commit/f407f37ca00710243e0d31c9586071d246b33c4b"><img src="assets/generated/commit-03.svg" alt="pixie: Remove GitHub push instructions from README" width="392"></a>
 <a href="https://github.com/mehroofsaba/sip-crunch/commit/ddd6fe1a20120ae19e4e1cda25e33858b2d6dfa6"><img src="assets/generated/commit-04.svg" alt="sip-crunch: Merge pull request #8 from mehroofsaba/feat/hero-branding-logo" width="392"></a>
