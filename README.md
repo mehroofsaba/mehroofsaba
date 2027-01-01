@@ -8,8 +8,8 @@
 <img src="assets/generated/head-repositories.svg" alt="Repositories" width="100%">
 
 <p align="center">
-<a href="https://github.com/mehroofsaba/typecraft"><img src="assets/generated/project-01.svg" alt="typecraft" width="392"></a>
-<a href="https://github.com/mehroofsaba/GitLore"><img src="assets/generated/project-02.svg" alt="GitLore" width="392"></a>
+<a href="https://github.com/mehroofsaba/GitLore"><img src="assets/generated/project-01.svg" alt="GitLore" width="392"></a>
+<a href="https://github.com/mehroofsaba/typecraft"><img src="assets/generated/project-02.svg" alt="typecraft" width="392"></a>
 <a href="https://github.com/mehroofsaba/kreate"><img src="assets/generated/project-03.svg" alt="kreate" width="392"></a>
 <a href="https://github.com/mehroofsaba/pixie"><img src="assets/generated/project-04.svg" alt="pixie" width="392"></a>
 <a href="https://github.com/mehroofsaba/sip-crunch"><img src="assets/generated/project-05.svg" alt="sip-crunch" width="392"></a>
@@ -19,12 +19,12 @@
 <img src="assets/generated/head-activity.svg" alt="Recent Activity" width="100%">
 
 <p align="center">
-<a href="https://github.com/mehroofsaba/typecraft/commit/926fc741a58cd8553a04884a8f68f6c7a5bc06bf"><img src="assets/generated/commit-01.svg" alt="typecraft: Merge pull request #1 from mehroofsaba/docs/polished-readme" width="392"></a>
-<a href="https://github.com/mehroofsaba/pixie/commit/f407f37ca00710243e0d31c9586071d246b33c4b"><img src="assets/generated/commit-02.svg" alt="pixie: Remove GitHub push instructions from README" width="392"></a>
-<a href="https://github.com/mehroofsaba/sip-crunch/commit/ddd6fe1a20120ae19e4e1cda25e33858b2d6dfa6"><img src="assets/generated/commit-03.svg" alt="sip-crunch: Merge pull request #8 from mehroofsaba/feat/hero-branding-logo" width="392"></a>
-<a href="https://github.com/mehroofsaba/TaskPetal/commit/38d97cc8686f504fb259f6b37faee652bfcd6460"><img src="assets/generated/commit-04.svg" alt="TaskPetal: Update README.md" width="392"></a>
-<a href="https://github.com/mehroofsaba/CyberDefuse/commit/e3ea4ba7a09320969ccdd72cbaeabb810fddfba6"><img src="assets/generated/commit-05.svg" alt="CyberDefuse: Add game description to README" width="392"></a>
-<a href="https://github.com/mehroofsaba/mori/commit/c1b30a6c6d4a30eca7b3a1f9622ba75b54421b3a"><img src="assets/generated/commit-06.svg" alt="mori: Fix formatting of section titles in README.md" width="392"></a>
+<a href="https://github.com/mehroofsaba/GitLore/commit/ee81898eb99595cc6813b7df647dcd4b306a6667"><img src="assets/generated/commit-01.svg" alt="GitLore: Describe your changes" width="392"></a>
+<a href="https://github.com/mehroofsaba/typecraft/commit/926fc741a58cd8553a04884a8f68f6c7a5bc06bf"><img src="assets/generated/commit-02.svg" alt="typecraft: Merge pull request #1 from mehroofsaba/docs/polished-readme" width="392"></a>
+<a href="https://github.com/mehroofsaba/pixie/commit/f407f37ca00710243e0d31c9586071d246b33c4b"><img src="assets/generated/commit-03.svg" alt="pixie: Remove GitHub push instructions from README" width="392"></a>
+<a href="https://github.com/mehroofsaba/sip-crunch/commit/ddd6fe1a20120ae19e4e1cda25e33858b2d6dfa6"><img src="assets/generated/commit-04.svg" alt="sip-crunch: Merge pull request #8 from mehroofsaba/feat/hero-branding-logo" width="392"></a>
+<a href="https://github.com/mehroofsaba/TaskPetal/commit/38d97cc8686f504fb259f6b37faee652bfcd6460"><img src="assets/generated/commit-05.svg" alt="TaskPetal: Update README.md" width="392"></a>
+<a href="https://github.com/mehroofsaba/CyberDefuse/commit/e3ea4ba7a09320969ccdd72cbaeabb810fddfba6"><img src="assets/generated/commit-06.svg" alt="CyberDefuse: Add game description to README" width="392"></a>
 </p>
 
 <img src="assets/generated/head-contributions.svg" alt="Contribution Activity" width="100%">
